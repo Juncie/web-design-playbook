@@ -26,6 +26,7 @@ When switching tools, use the same playbook version and project brief. Keep the 
 | [Accessibility](principles/accessibility.md) | Designing and testing accessible journeys |
 | [Search and analytics](principles/growth.md) | Planning SEO, local discovery, AI search and conversion measurement |
 | [Privacy and legal review](principles/privacy.md) | Mapping data use, consent, notices and terms |
+| [Testing and visual review](principles/review.md) | Choosing checks and documenting reproducible findings |
 
 The first release defines the working agreement. Its intended environments are local sessions in Codex, Claude Code and Cursor. Use the prompt above until automatic discovery has been verified in your setup.
 
