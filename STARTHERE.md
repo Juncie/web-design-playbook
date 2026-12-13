@@ -35,5 +35,6 @@ Match the work and its effects to the entries below. Read only applicable sectio
 | A request conflicts with the goal, evidence is missing or the user wants more autonomy | [Judgment and delegation](principles/agent-behavior.md#judgment-and-delegation) |
 | Scope grows, estimates slip or work stalls | [Time and recovery](principles/agent-behavior.md#time-and-recovery) |
 | Choosing checks, presenting results or proposing a lesson | [Verification and feedback](principles/agent-behavior.md#verification-and-feedback) |
+| Exploring visual references, designing pages, checking artwork or adapting motion and mobile interactions | [Art direction](principles/art-direction.md) |
 
 If a needed guide is unavailable, use the project’s documented requirements. State any material gap. Never claim to have applied guidance you could not read.

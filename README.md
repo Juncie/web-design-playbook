@@ -18,6 +18,7 @@ When switching tools, use the same playbook version and project brief. Keep the 
 | --- | --- |
 | [Start here](STARTHERE.md) | Starting, adopting or resuming a project |
 | [Agent behavior and decision making](principles/agent-behavior.md) | Delegating decisions, challenging assumptions, testing and controlling time |
+| [Art direction and interaction](principles/art-direction.md) | Interpreting references, inspecting artwork and adapting motion and layouts for different screens |
 
 The first release defines the working agreement. Its intended environments are local sessions in Codex, Claude Code and Cursor. Use the prompt above until automatic discovery has been verified in your setup.
 
