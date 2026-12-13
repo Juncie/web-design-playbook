@@ -36,5 +36,6 @@ Match the work and its effects to the entries below. Read only applicable sectio
 | Scope grows, estimates slip or work stalls | [Time and recovery](principles/agent-behavior.md#time-and-recovery) |
 | Choosing checks, presenting results or proposing a lesson | [Verification and feedback](principles/agent-behavior.md#verification-and-feedback) |
 | Exploring visual references, designing pages, checking artwork or adapting motion and mobile interactions | [Art direction](principles/art-direction.md) |
+| Planning a page, writing copy or changing a call to action, form message or conversion path | [Copywriting and conversion](principles/copywriting.md) |
 
 If a needed guide is unavailable, use the project’s documented requirements. State any material gap. Never claim to have applied guidance you could not read.
