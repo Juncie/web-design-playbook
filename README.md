@@ -27,6 +27,7 @@ When switching tools, use the same playbook version and project brief. Keep the 
 | [Search and analytics](principles/growth.md) | Planning SEO, local discovery, AI search and conversion measurement |
 | [Privacy and legal review](principles/privacy.md) | Mapping data use, consent, notices and terms |
 | [Testing and visual review](principles/review.md) | Choosing checks and documenting reproducible findings |
+| [Deployment and documentation](principles/delivery.md) | Preparing previews, releases, rollback and handoff |
 
 The first release defines the working agreement. Its intended environments are local sessions in Codex, Claude Code and Cursor. Use the prompt above until automatic discovery has been verified in your setup.
 

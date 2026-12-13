@@ -44,5 +44,6 @@ Match the work and its effects to the entries below. Read only applicable sectio
 | Launching public content, changing URLs or measuring actions | [Search and analytics](principles/growth.md) |
 | Adding data collection, vendors, cookies, payments or legal pages | [Privacy and legal review](principles/privacy.md) |
 | Checking work, reviewing UI or preparing a milestone | [Testing and visual review](principles/review.md) |
+| Shipping, changing environments or handing off a project | [Deployment and documentation](principles/delivery.md) |
 
 If a needed guide is unavailable, use the project’s documented requirements. State any material gap. Never claim to have applied guidance you could not read.
