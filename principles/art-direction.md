@@ -32,6 +32,18 @@ A stark furniture catalog and a colorful festival poster might both give one ove
 - A label that says “Choose a date” rarely needs a paragraph explaining the calendar. Keep help that prevents a mistake or clarifies a consequence.
 - Reject generic AI imagery, recycled filler, blinking decoration and gradients that do nothing for hierarchy or readability. A status indicator must communicate a real state.
 
+### Diagnose a weak composition
+
+Use design theory to form a hypothesis, then check the rendered result with real content.
+
+| Symptom | Principle | Try and verify |
+| --- | --- | --- |
+| An error appears to belong to the next field | [Proximity](https://lawsofux.com/law-of-proximity/) | Tighten the gap within the field group and increase the gap between fields. |
+| Every item has a border and the page feels crowded | [Common region](https://lawsofux.com/law-of-common-region/) | Group a related set with one shared surface. Check whether alignment alone is enough for the items inside. |
+| A frequent control is hard to reach | [Fitts’s law](https://lawsofux.com/fittss-law/) | Increase the hit area or shorten the travel. Check for accidental activation of adjacent controls. |
+| Visitors must weigh several unfamiliar choices at once | [Hick’s law](https://lawsofux.com/hicks-law/) | Group choices by the decision being made. Keep common tasks direct and preserve expert shortcuts. |
+| Everything looks equally urgent | [Isolation effect](https://lawsofux.com/von-restorff-effect/) | Reserve a distinctive treatment for the priority and review the page at thumbnail size. |
+
 ## Create and inspect assets
 
 Prefer authentic client work, real photography and purpose-built graphics. Where new artwork is needed, recommend a source or method and ask whether to use a design tool or generate it, unless already decided. Start with Figma as the preferred tool, support alternatives such as Illustrator, Photoshop or Canva and help with setup. Check usage rights and record sources in the project.
