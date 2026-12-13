@@ -39,5 +39,6 @@ Match the work and its effects to the entries below. Read only applicable sectio
 | Planning a page, writing copy or changing a call to action, form message or conversion path | [Copywriting and conversion](principles/copywriting.md) |
 | Building or changing a form, validation, submission endpoint or downstream data flow | [Forms and data handling](principles/forms.md) |
 | Choosing infrastructure, coding or refactoring | [Architecture and coding standards](principles/architecture.md) |
+| Changing media, animations, bundles, queries or responsiveness | [Performance](principles/performance.md) |
 
 If a needed guide is unavailable, use the project’s documented requirements. State any material gap. Never claim to have applied guidance you could not read.
