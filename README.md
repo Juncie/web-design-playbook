@@ -12,6 +12,10 @@ Keep a local copy of this repository alongside your projects. Give your agent ac
 
 When switching tools, use the same playbook version and project brief. Keep the brief, client assets and private decisions in the project. A client should be able to run, build and maintain their site without this repository.
 
+## For people
+
+Use the [Web design field guide](learn/README.md) to turn a visual idea into a precise request. Explore [design theory in practice](learn/theory.md) when a composition feels wrong. Both stay outside the agent startup path.
+
 ## Reading guide
 
 | Resource | Use it for |
