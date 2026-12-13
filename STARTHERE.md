@@ -51,5 +51,6 @@ For example, a typo in a button calls for a fit check. A new booking flow also t
 | Choosing a visual language or reconciling references | [Design styles](skills/design-styles/SKILL.md) |
 | Planning scrollytelling, pinned scenes or moving backdrops | [Scroll choreography](skills/scroll-effects/SKILL.md) |
 | Considering a 3D scene, model viewer or product render | [3D for the web](skills/web-3d/SKILL.md) |
+| Designing metrics, reports or an operational queue | [Dashboards](skills/dashboards/SKILL.md) |
 
 If a needed guide is unavailable, use the project’s documented requirements. State any material gap. Never claim to have applied guidance you could not read.
