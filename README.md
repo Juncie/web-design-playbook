@@ -6,6 +6,8 @@ An emergency repair service should make it easy to call from the sidewalk. An ar
 
 ## Start a project
 
+[Set up Codex, Claude Code or Cursor](start/tools.md) · [Open the startup index](STARTHERE.md) · [Use the project brief](start/project-template.md)
+
 Keep a local copy of this repository alongside your projects. Give your agent access to the playbook and open the project you want to work on. Replace the path in this prompt with your local path.
 
 > Read `<playbook>/STARTHERE.md` once. Work in the current project. Check what we already know, then recommend the next decision.
@@ -33,6 +35,11 @@ Use the [Web design field guide](learn/README.md) to turn a visual idea into a p
 | [Privacy and legal review](principles/privacy.md) | Mapping data use, consent, notices and terms |
 | [Testing and visual review](principles/review.md) | Choosing checks and documenting reproducible findings |
 | [Deployment and documentation](principles/delivery.md) | Preparing previews, releases, rollback and handoff |
+
+## Optional skills
+
+| Skill | When to use it |
+| --- | --- |
 | [Design styles](skills/design-styles/SKILL.md) | Choose or combine visual styles from references and translate them into an original layout |
 | [Scroll choreography](skills/scroll-effects/SKILL.md) | Design and test scroll-linked transitions, connected sections and continuous marquees |
 | [3D for the web](skills/web-3d/SKILL.md) | Plan Blender assets, Three.js rendering and lighter alternatives for interactive scenes |
@@ -40,7 +47,7 @@ Use the [Web design field guide](learn/README.md) to turn a visual idea into a p
 | [Admin panels](skills/admin-panels/SKILL.md) | Design role-aware administration, safe bulk changes and recovery for privileged tasks |
 | [Visual assets](skills/visual-assets/SKILL.md) | Source, commission or create photography, illustrations and brand graphics for a specific layout |
 
-The first release defines the working agreement. Its intended environments are local sessions in Codex, Claude Code and Cursor. Use the prompt above until automatic discovery has been verified in your setup.
+The optional skills work as linked Markdown guides. Each has a SKILL.md entry point. Direct access through the index works without installing a skill pack. Verify any automatic discovery in your own setup.
 
 ## Public reference
 
