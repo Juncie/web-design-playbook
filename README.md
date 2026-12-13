@@ -30,6 +30,7 @@ When switching tools, use the same playbook version and project brief. Keep the 
 | [Testing and visual review](principles/review.md) | Choosing checks and documenting reproducible findings |
 | [Deployment and documentation](principles/delivery.md) | Preparing previews, releases, rollback and handoff |
 | [Design styles](skills/design-styles/SKILL.md) | Choose or combine visual styles from references and translate them into an original layout |
+| [Scroll choreography](skills/scroll-effects/SKILL.md) | Design and test scroll-linked transitions, connected sections and continuous marquees |
 
 The first release defines the working agreement. Its intended environments are local sessions in Codex, Claude Code and Cursor. Use the prompt above until automatic discovery has been verified in your setup.
 

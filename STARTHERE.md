@@ -49,5 +49,6 @@ For example, a typo in a button calls for a fit check. A new booking flow also t
 | Checking work, reviewing UI or preparing a milestone | [Testing and visual review](principles/review.md) |
 | Shipping, changing environments or handing off a project | [Deployment and documentation](principles/delivery.md) |
 | Choosing a visual language or reconciling references | [Design styles](skills/design-styles/SKILL.md) |
+| Planning scrollytelling, pinned scenes or moving backdrops | [Scroll choreography](skills/scroll-effects/SKILL.md) |
 
 If a needed guide is unavailable, use the project’s documented requirements. State any material gap. Never claim to have applied guidance you could not read.
