@@ -48,5 +48,6 @@ For example, a typo in a button calls for a fit check. A new booking flow also t
 | Adding data collection, vendors, cookies, payments or legal pages | [Privacy and legal review](principles/privacy.md) |
 | Checking work, reviewing UI or preparing a milestone | [Testing and visual review](principles/review.md) |
 | Shipping, changing environments or handing off a project | [Deployment and documentation](principles/delivery.md) |
+| Choosing a visual language or reconciling references | [Design styles](skills/design-styles/SKILL.md) |
 
 If a needed guide is unavailable, use the project’s documented requirements. State any material gap. Never claim to have applied guidance you could not read.
