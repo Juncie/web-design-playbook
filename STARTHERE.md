@@ -38,5 +38,6 @@ Match the work and its effects to the entries below. Read only applicable sectio
 | Exploring visual references, designing pages, checking artwork or adapting motion and mobile interactions | [Art direction](principles/art-direction.md) |
 | Planning a page, writing copy or changing a call to action, form message or conversion path | [Copywriting and conversion](principles/copywriting.md) |
 | Building or changing a form, validation, submission endpoint or downstream data flow | [Forms and data handling](principles/forms.md) |
+| Choosing infrastructure, coding or refactoring | [Architecture and coding standards](principles/architecture.md) |
 
 If a needed guide is unavailable, use the project’s documented requirements. State any material gap. Never claim to have applied guidance you could not read.

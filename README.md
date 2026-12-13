@@ -21,6 +21,7 @@ When switching tools, use the same playbook version and project brief. Keep the 
 | [Art direction and interaction](principles/art-direction.md) | Interpreting references, inspecting artwork and adapting motion and layouts for different screens |
 | [Copywriting and conversion](principles/copywriting.md) | Shaping the offer, writing interface text and helping visitors take the next step |
 | [Forms and data handling](principles/forms.md) | Validating fields, preventing spam, protecting submissions and recovering from failures |
+| [Architecture and coding standards](principles/architecture.md) | Selecting the stack, structuring code and reusing styles |
 
 The first release defines the working agreement. Its intended environments are local sessions in Codex, Claude Code and Cursor. Use the prompt above until automatic discovery has been verified in your setup.
 
