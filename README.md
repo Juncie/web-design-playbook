@@ -1,0 +1,28 @@
+# Juncie Web Design Playbook
+
+**Standardize the quality and decision-making process while preserving creative freedom.**
+
+An emergency repair service should make it easy to call from the sidewalk. An architecture studio might win an inquiry by letting a visitor explore a single room in detail. Both deserve the same care with accessibility, performance and testing. Their visitors need different experiences.
+
+## Start a project
+
+Keep a local copy of this repository alongside your projects. Give your agent access to the playbook and open the project you want to work on. Replace the path in this prompt with your local path.
+
+> Read `<playbook>/STARTHERE.md` once. Work in the current project. Check what we already know, then recommend the next decision.
+
+When switching tools, use the same playbook version and project brief. Keep the brief, client assets and private decisions in the project. A client should be able to run, build and maintain their site without this repository.
+
+## Reading guide
+
+| Resource | Use it for |
+| --- | --- |
+| [Start here](STARTHERE.md) | Starting, adopting or resuming a project |
+| [Agent behavior and decision making](principles/agent-behavior.md) | Delegating decisions, challenging assumptions, testing and controlling time |
+
+The first release defines the working agreement. Its intended environments are local sessions in Codex, Claude Code and Cursor. Use the prompt above until automatic discovery has been verified in your setup.
+
+## Public reference
+
+You may read this repository and fork it as permitted by [GitHub’s terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). No general reuse license is offered. Ask for separate permission for broader use. Third-party materials retain their own terms.
+
+Every proposed addition requires the maintainer’s approval before it enters the public playbook. Keep credentials, client records, raw feedback and unapproved screenshots out of this repository.
