@@ -33,6 +33,7 @@ When switching tools, use the same playbook version and project brief. Keep the 
 | [Scroll choreography](skills/scroll-effects/SKILL.md) | Design and test scroll-linked transitions, connected sections and continuous marquees |
 | [3D for the web](skills/web-3d/SKILL.md) | Plan Blender assets, Three.js rendering and lighter alternatives for interactive scenes |
 | [Dashboards](skills/dashboards/SKILL.md) | Design operational or analytical dashboards around decisions, reliable metrics and drill-downs |
+| [Admin panels](skills/admin-panels/SKILL.md) | Design role-aware administration, safe bulk changes and recovery for privileged tasks |
 
 The first release defines the working agreement. Its intended environments are local sessions in Codex, Claude Code and Cursor. Use the prompt above until automatic discovery has been verified in your setup.
 
