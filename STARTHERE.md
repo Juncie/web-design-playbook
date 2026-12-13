@@ -53,5 +53,6 @@ For example, a typo in a button calls for a fit check. A new booking flow also t
 | Considering a 3D scene, model viewer or product render | [3D for the web](skills/web-3d/SKILL.md) |
 | Designing metrics, reports or an operational queue | [Dashboards](skills/dashboards/SKILL.md) |
 | Building privileged screens, role controls or bulk actions | [Admin panels](skills/admin-panels/SKILL.md) |
+| Sourcing images, planning custom artwork or inspecting generated assets | [Visual assets](skills/visual-assets/SKILL.md) |
 
 If a needed guide is unavailable, use the project’s documented requirements. State any material gap. Never claim to have applied guidance you could not read.
