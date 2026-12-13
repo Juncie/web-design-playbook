@@ -41,5 +41,6 @@ Match the work and its effects to the entries below. Read only applicable sectio
 | Choosing infrastructure, coding or refactoring | [Architecture and coding standards](principles/architecture.md) |
 | Changing media, animations, bundles, queries or responsiveness | [Performance](principles/performance.md) |
 | Changing layout, navigation, controls, content or motion | [Accessibility](principles/accessibility.md) |
+| Launching public content, changing URLs or measuring actions | [Search and analytics](principles/growth.md) |
 
 If a needed guide is unavailable, use the project’s documented requirements. State any material gap. Never claim to have applied guidance you could not read.
