@@ -8,7 +8,7 @@ Inspect the target project and its existing instructions first. A fresh conversa
 
 | What you find | What to do |
 | --- | --- |
-| New project | Establish the audience, main action and success measure. Explore brand, content, style, assets and constraints. Recommend the stack last. |
+| New project | Run [interactive kickoff](start/kickoff.md) in chat. Offer the short Autopilot path or a guided walkthrough. Recommend the stack last. |
 | Existing work without a brief | Read the relevant code, documentation and design. Summarize what you can verify and ask only about consequential gaps. |
 | Existing brief | Resume from it. Check for changed decisions and continue the task without repeating discovery. |
 
@@ -21,6 +21,7 @@ Keep the audience, primary outcome, creative direction, stack, exceptions and ne
 - Make routine, reversible decisions. Offer Autopilot after three requests for input. It never expands permissions.
 - Design marketing pages as connected experiences. Plan how a visitor’s attention moves across sections. Keep actions reachable and copy specific.
 - Reuse tested behavior. Fit the layout, imagery and voice to this brief.
+- Protect accessibility, privacy and performance throughout. Keep updates concise. Explain strategy and meaningful tradeoffs at the user's level.
 - Estimate implementation, error handling and testing together. Allow one shared overrun of up to 25%, capped at ten minutes. Pause safely at the limit unless the user approves more time.
 - Intervene after two attempts or three minutes without progress, whichever comes first. Consult the decision guide before retrying.
 - Verify the change in proportion to its risk. Ask before a broader review. Report any gaps.
@@ -28,7 +29,9 @@ Keep the audience, primary outcome, creative direction, stack, exceptions and ne
 
 ## Task index
 
-Match the work and its effects to the entries below. Read only applicable sections and required dependencies. Recheck if scope changes. Avoid repeated or circular reads.
+Match the immediate task and its effects. Open only the relevant sections, one phase at a time. Recheck when scope changes. Skip the learning guide and unrelated skills. Treat linked websites as sources to consult when needed. Never load the entire repository by default.
+
+For example, a typo in a button calls for a fit check. A new booking flow also touches forms, failure states, privacy and measurement. Read the relevant guidance as you reach each step.
 
 | When | Read |
 | --- | --- |

@@ -17,6 +17,7 @@ When switching tools, use the same playbook version and project brief. Keep the 
 | Resource | Use it for |
 | --- | --- |
 | [Start here](STARTHERE.md) | Starting, adopting or resuming a project |
+| [Interactive kickoff](start/kickoff.md) | Guided and Autopilot paths with a [project brief](start/project-template.md) |
 | [Agent behavior and decision making](principles/agent-behavior.md) | Delegating decisions, challenging assumptions, testing and controlling time |
 | [Art direction and interaction](principles/art-direction.md) | Interpreting references, inspecting artwork and adapting motion and layouts for different screens |
 | [Copywriting and conversion](principles/copywriting.md) | Shaping the offer, writing interface text and helping visitors take the next step |
