@@ -21,6 +21,14 @@ Keep the goal, audience, action, design, stack, exceptions and next step in the 
 - After two failed attempts or three minutes without progress, whichever comes first, pause the affected step and consult the recovery guide.
 - Get explicit approval for public playbook additions and each commit. Keep screenshots private unless separately cleared.
 
+## Report playbook use
+
+End every update that makes a change or decision with one line. Name each section and what it shaped, a phrase each.
+
+`Playbook JWP-c7c8: <sections> — <how they shaped the work>`
+
+Write `Playbook JWP-c7c8: not used — <reason>` when no section applied. The tag exists only in this file, so never write it from memory of another source. If you notice you stopped adding the line, reread this file. See [reporting](principles/agent-behavior.md#reporting-playbook-use).
+
 ## Task index
 
 Read relevant sections only, one phase at a time. Recheck when scope changes. Skip the human field guide. A button typo needs a fit check. New booking also involves form handling, privacy and recovery.

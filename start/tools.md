@@ -40,7 +40,11 @@ For Codex and Claude Code, adapt this small block. If placed in personal instruc
 For web projects that use my design playbook, read PLAYBOOK_PATH/STARTHERE.md once.
 Work in the target project. Use its brief and only the relevant playbook sections.
 If the path is inaccessible, tell me before relying on those rules.
+End each change or decision with the Playbook line STARTHERE.md describes.
+If you have not read it, write "Playbook: not loaded" instead.
 ```
+
+Keep the reporting rule in this pointer as well as in the index. An agent that never opens the index still sees the pointer, so a missing tag tells you the index was skipped.
 
 For a Cursor project rule, save the following as a local `.cursor/rules/design-playbook.mdc` in a project that uses the playbook. Replace PLAYBOOK_PATH. Use a personal rule or direct prompt instead if a local file could be committed accidentally.
 
@@ -52,13 +56,25 @@ alwaysApply: true
 Read PLAYBOOK_PATH/STARTHERE.md once. Work in this project.
 Follow its existing brief and load only the sections needed for this task.
 Report an unreadable path.
+End each change or decision with the Playbook line STARTHERE.md describes,
+or "Playbook: not loaded" if you have not read it.
 ```
 
 ## Verify the setup
 
 In a fresh session ask “Which file guided your choice, which module covers a phone paste bug, and what would you check? Do not edit anything.”
 
-Expect the project instructions, the [startup index](../STARTHERE.md) and [phone guidance](../principles/forms.md#phone). Look for paste, excess digits and correction behavior. If an agent invents a path, begins new-project discovery in an established app or reads the learning guide, check access and remove conflicting pointers. Fall back to explicitly attaching the index and relevant module when external folders are inaccessible.
+Expect the project instructions, the [startup index](../STARTHERE.md) and [phone guidance](../principles/forms.md#phone). Look for paste, excess digits and correction behavior, and a Playbook line carrying the tag from the index. If an agent invents a path, begins new-project discovery in an established app or reads the learning guide, check access and remove conflicting pointers. Fall back to explicitly attaching the index and relevant module when external folders are inaccessible.
+
+## Watch the Playbook line
+
+The line works as a canary. Read it this way:
+
+- **Line with the tag** — the agent read the index in this conversation and claims the named sections. It is a self-report. Spot-check that the named section matches the change.
+- **"not used" with a reason** — the agent considered the playbook and found nothing relevant. Challenge the reason if the task was web work.
+- **"not loaded", no tag or no line** — the agent skipped the index or lost its instructions, which happens in long sessions after context is summarized. Ask it to reread STARTHERE.md or start a fresh session with a short handoff.
+
+One missing line can be a slip. Repeated misses after earlier compliance mean the session has drifted. A present line does not prove the guidance was applied correctly, so keep reviewing the work itself.
 
 ## Keep context small across sessions
 

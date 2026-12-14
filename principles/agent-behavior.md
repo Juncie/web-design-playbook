@@ -34,6 +34,16 @@ Every addition should earn its place. Remove instructions that repeat obvious co
 - Offer Autopilot after three requests for input in the same task. The user can turn it on or off at any time. Confirm its scope and consolidate routine decisions while it is active.
 - Continue independent work while answers are pending. Where supported, allow about one minute for routine guidance before using an already delegated, reversible default. Required approvals always need an explicit answer.
 
+### Reporting playbook use
+
+The playbook line shows the user when this guidance shaped the work and when it did not. Add it after each change or decision, not only at the end of a task. Name sections that actually changed the result. Skip sections you only opened.
+
+> Playbook JWP-c7c8: Forms → Phone (paste kept whole, excess digits rejected, caret preserved); Review (regression test for the paste case).
+
+> Playbook JWP-c7c8: not used — dependency update with no design or behavior change.
+
+When a subagent did the work, report the sections it applied. Never claim a section you did not read in this conversation.
+
 ## Time and recovery
 
 Estimate the complete task, including inspection, implementation, expected error handling, successful and failed test cases, likely corrections and retesting. Preserve the original estimate.
