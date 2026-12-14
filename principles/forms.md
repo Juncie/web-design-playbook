@@ -8,11 +8,19 @@ Identify what the person expects, which fields the business actually needs, who 
 
 Name the event that earns a success message. For a quote request, that might be a saved inquiry the team can retrieve. If the only delivery channel is email, an unsent message sitting in browser memory is a failed submission.
 
+## Check the first screen
+
+Open the page as a returning customer. Can you reach **Sign in** without scrolling through a registration form? Place the link near the top, for example just below the single sign-on buttons. Check that keyboard users reach it before the first field and that signing in takes them back to their intended destination.
+
+Read each line alongside the controls. Keep it if it helps someone choose, enter a value, understand a consequence or fix an error. Remove a tagline that delays the first action or a sentence that repeats an obvious choice. Check the result on the smallest supported screen in every supported reading direction.
+
 ## Give feedback at the right moment
 
 | Moment | Expected behavior |
 | --- | --- |
-| First visit | Show persistent labels, required status and useful examples. Leave untouched fields quiet. Use appropriate input types and autocomplete values. |
+| First visit | Show persistent labels and useful examples. Use appropriate input types and autocomplete values. Leave untouched fields quiet. |
+| Required fields | Pair a consistent visible marker with native required semantics. For “choose at least one,” mark the group and explain the minimum once. Mark conditional fields when they appear. Leave optional choices unmarked. |
+| Complete selection | When a date or other complete selection clearly fails a rule, show the specific error beside that field immediately. An earlier blank field must never hide it. |
 | Leaving a field | Validate on blur. For a composite control, wait until focus leaves the whole control. |
 | Correcting a field | Recheck on input after an error appears. Clear it as soon as the value passes the relevant check. Ignore stale asynchronous results and avoid announcements on every keystroke. |
 | Submitting | Validate all fields, including untouched ones. Associate each error with its input. Focus the first invalid field or a linked error summary for a long form. |
@@ -27,6 +35,13 @@ Prefer native controls, including selects, when they support the task. Test cust
 ### Names
 
 When collecting names, use separate first and last name fields with `given-name` and `family-name` autocomplete. Preserve Unicode, spaces, apostrophes, hyphens and the user’s capitalization. Support [people with a single name](https://www.w3.org/International/questions/qa-personal-names) without inventing a surname.
+
+### Dates and age limits
+
+- Establish the business rule first. Collect a full birth date only when the product needs it. For age limits, agree on the reference time zone, cutoff birthday and leap-day behavior. Use the same calendar rules in the browser and on the server.
+- Distinguish a blank field, an impossible date, a future birth date and a valid date that fails the age rule. Reject calendar overflow such as February 30. Some native date controls return an empty value for invalid input. Check the control’s validity on blur and submit before telling someone they left it blank.
+- Let people finish typing a date. Validate a complete selection immediately and an unfinished entry when focus leaves the control. Keep the error associated with that field until corrected, even when another field changes. Preserve entered values.
+- If the product requires an explicit age declaration, put an unchecked box next to the date. Validate both independently on the server. A tick cannot override an ineligible date, and a birth date alone cannot record an explicit declaration.
 
 ### Phone
 
@@ -67,6 +82,8 @@ Use synthetic data and sandbox destinations. For a new form, test each applicabl
 | Check | Evidence |
 | --- | --- |
 | Input | Keyboard and phone entry, paste, autofill, blur, correction, untouched submit and an accessible error path work. |
+| Returning user | Reach sign-in before the first registration field on a narrow screen. Confirm the original destination survives the switch. |
+| Date and age | With earlier fields blank, try today, tomorrow, an impossible day, a valid leap day, the cutoff birthday and one day too young. Correct the date without submitting. Test any required declaration both unchecked and checked, including after single sign-on. |
 | Boundaries | Test a single name, a plus-tagged email, a nonexistent domain, a DNS timeout, a placeholder phone and an overlong paste. |
 | Server | Automated tests reject invalid, oversized and unauthorized requests independently of the UI. Throttling and spam controls recover correctly. |
 | Recovery | Test double submit, a timeout after saving and a downstream failure. Verify one intended record and no duplicate delivery. |
