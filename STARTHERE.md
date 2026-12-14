@@ -33,6 +33,7 @@ Read relevant sections only, one phase at a time. Recheck when scope changes. Sk
 | References, composition, motion or touch | [Art direction](principles/art-direction.md) |
 | Voice, UI text, offers or CTAs | [Copywriting and conversion](principles/copywriting.md) |
 | Fields, validation, spam or submissions | [Forms and data](principles/forms.md) |
+| Email verification, password resets, receipts or notifications | [Transactional email](principles/transactional-email.md) |
 | Stack, code, CSS or refactoring | [Architecture](principles/architecture.md) |
 | Media, scripts, queries or speed | [Performance](principles/performance.md) |
 | Layout, controls or assistive technology | [Accessibility](principles/accessibility.md) |

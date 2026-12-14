@@ -28,6 +28,7 @@ Use the [Web design field guide](learn/README.md) to turn a visual idea into a p
 | [Art direction and interaction](principles/art-direction.md) | Interpreting references, inspecting artwork and adapting motion and layouts for different screens |
 | [Copywriting and conversion](principles/copywriting.md) | Shaping the offer, writing interface text and helping visitors take the next step |
 | [Forms and data handling](principles/forms.md) | Validating fields, preventing spam, protecting submissions and recovering from failures |
+| [Transactional email](principles/transactional-email.md) | Writing account messages and receipts, testing delivery and handling failures |
 | [Architecture and coding standards](principles/architecture.md) | Selecting the stack, structuring code and reusing styles |
 | [Performance](principles/performance.md) | Measuring real interactions, rendering cost and mobile tradeoffs |
 | [Accessibility](principles/accessibility.md) | Designing and testing accessible journeys |

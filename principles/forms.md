@@ -58,6 +58,8 @@ If the connection drops after a write, check the existing result before repeatin
 
 Track delivery separately from storage. If the team can retrieve a saved inquiry but the staff notification fails, confirm receipt to the visitor. Record the failure, retry only the notification with a bounded retry policy and alert the team through a working channel if retries fail.
 
+For confirmations and staff alerts, follow the [transactional email](transactional-email.md) from the form to the recipient’s next action.
+
 ## Verify before handoff
 
 Use synthetic data and sandbox destinations. For a new form, test each applicable row and record any gaps.
