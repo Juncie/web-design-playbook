@@ -11,6 +11,8 @@ Ask what visitors need to learn from the scene. A fixed view may need one excell
 
 Agree on references, usage rights, output dimensions and device targets. Confirm available tools and assets. Ask before commissioning or purchasing anything. Show a low-cost lighting and camera study from the actual hero crop before detailing the model.
 
+For scenes with placed assets, vegetation or staging, agree on composition through cheap previews before any render. Follow [3D composition review](composition-review.md).
+
 ## Blender to browser
 
 1. Establish real-world dimensions, pivot, orientation, camera and a recognizable silhouette. Check the actual gesture or mechanism. Compose the phone view separately if the focal point moves.
